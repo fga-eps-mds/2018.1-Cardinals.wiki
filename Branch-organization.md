@@ -2,8 +2,8 @@
 
 **develop**:
 
-**feature_* **:
+**feature_***:
 
-**release_* **:
+**release_***:
 
-**hotfix_* **:
+**hotfix_***:
