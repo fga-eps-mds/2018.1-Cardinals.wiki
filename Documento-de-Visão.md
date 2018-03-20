@@ -57,6 +57,8 @@ O ???? foi pensado com o propósito de ajudar gestores que querem acompanhar a p
 # 2. Posicionamento
 
 ## 2.1. Oportunidade de Negócio
+<p align="justify">A Metodologia Ágil aplicada na Engenharia de Software tem como objetivo tornar os processos de desenvolvimento mais rápidos e eficientes, estabelecer métricas, automatizar de tarefas e fazer uma boa da gestão da equipe.</p>
+<p align="justify">A plataforma ????? tem o objetivo de dar um auxílio às equipes de desenvolvimento de software em relação a gestão de projetos e gestão da equipe. E também tem o objetivo de ser um ambiente para monitoramento e acompanhamento de todo o processo produtivo de software de um indivíduo e/ou equipe. </p>
 
 ## 2.2. Declaração do problema
  
