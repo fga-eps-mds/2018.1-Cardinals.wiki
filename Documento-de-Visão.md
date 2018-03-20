@@ -3,7 +3,7 @@
 ## Histórico de Revisões
 | Data | Versão | Descrição | Autor |
 20/03/2018 | /./| Introdução | Lorrany dos Santos Azevedo |
-||  | | |
+
 
 # Sumário
 1.[Introdução](#1-introdu%C3%A7%C3%A3o)
