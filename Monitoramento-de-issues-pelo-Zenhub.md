@@ -7,14 +7,14 @@ Para ver os pipelines de issues basta entrar na aba "Boards" na página do repos
 ### Pipelines
 
 #### Backlog
-Todas as issues vão automaticamente para este pipeline. As issues priorizadas e que serão feitas dentro de uma sprint devem ser deslocadas para o pipeline de Sprint backlog
+Todas as issues são automaticamente para esta pipeline quando criadas. As issues priorizadas e que serão feitas dentro de uma sprint devem ser deslocadas para o pipeline de Sprint backlog
 
 #### Sprint backlog
-São tarefas a serem realizadas dentro da sprint atual.
+São tarefas a serem realizadas dentro da sprint atual. As issues são movidas manualmente para esta pipeline.
 
 #### In Progress
-Issues que já foram iniciadas dentro de uma sprint devem ser movidas para esta pipeline.
+Issues que já foram iniciadas dentro de uma sprint devem ser movidas manualmente para esta pipeline.
 
 #### Closed
-Issues que foram fechadas no Github são automaticamente deslocada para esta pipeline.
+Issues que foram fechadas no Github são automaticamente deslocadas para esta pipeline.
 
