@@ -73,11 +73,18 @@ O ???? foi pensado com o propósito de ajudar gestores que querem acompanhar a p
 **Nosso produto** |  
  
 ## 2.3. Descrição da posição do produto
+---------|-------------
+----------|-------------
+**Para** | 
+**Que** | 
+**O**  | 
+**Que** | 
+**Diferente** | 
+**Nosso produto** | 
 
 # 3. Descrição dos Envolvidos
 
 ## 3.1. Demográficos de mercado
-
 
 ## 3.2. Resumo das partes associadas|
 
