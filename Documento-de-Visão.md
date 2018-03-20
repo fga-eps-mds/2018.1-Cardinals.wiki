@@ -41,7 +41,7 @@
 8. [Referências Bibliográficas](#8-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 # 1. Introdução
-### 1.1. Propósito
+### 1.1. Objetivo
 
 O propósito deste documento é aprensetar a plataforma ???? e determinar sua ultilidade e suas funcionalidades, com isso serão relatadas de forma detalhada e objetiva todas as inovações e vantagens oferecidas pela aplicação através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimento da plataforma para os usuários e investidores que irão utilizá-la.
 
