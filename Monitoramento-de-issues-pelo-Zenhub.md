@@ -4,9 +4,9 @@ O monitoramento de issues será feito por meio da extensão Zenhub. A extensão 
 
 Para ver os pipelines de issues basta entrar na aba "Boards" na página do repositório.
 
-## Pipelines
+### Pipelines
 
-#### Backlog:
+#### Backlog
 Todas as issues vão automaticamente para este pipeline. As issues priorizadas e que serão feitas dentro de uma sprint devem ser deslocadas para o pipeline de Sprint backlog
 
 #### Sprint backlog
