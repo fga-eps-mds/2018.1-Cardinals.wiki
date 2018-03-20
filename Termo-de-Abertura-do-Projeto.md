@@ -1,0 +1,71 @@
+## Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+| ---- | :----: | --------- | :---: |
+| xx/xx | 0.1 | xx | xxx |
+
+------------------------------------
+## Sumário
+1. [Introdução](#1-introdu%C3%A7%C3%A3o)
+2. [Descrição do Projeto](#2-descri%C3%A7%C3%A3o-do-projeto)
+3. [Propósito do Projeto](#3-propósito-do-projeto)
+4. [Oportunidade de Negócio](#4-oportunidade-de-neg%C3%B3cio)
+5. [Escopo do Projeto](#5-escopo-do-projeto)
+6. [Equipe e Papéis](#6-equipe-e-pap%C3%A9is)
+7. [Prazo](#7-prazo)
+8. [Custo](#8-custo)
+9. [Estratégia de Comunicação](#9-estrat%C3%A9gia-de-comunica%C3%A7%C3%A3o)
+10. [Referências Bibliográficas](#10-refer%C3%AAncias-bibliogr%C3%A1ficas)
+
+------------------------------------
+
+## 1. Introdução
+
+## 2. Descrição do Projeto
+
+## 3. Propósito do Projeto
+
+## 4. Oportunidade de Negócio
+
+## 5. Escopo do Projeto
+
+## 6. Equipe e Papéis
+
+| Papel | Responsabilidade |
+| :---: | :--------------: |
+| xx | xx |
+
+
+| Membro do Time | Papel |
+| :-------: | :---: |
+| xx | xx |
+
+## 7. Prazo
+
+## 8. Custo
+
+### 8.1. Recursos Humanos
+
+|      | **Quantidade** | **Carga Horária** | **Custo Total** |
+| :--: | :------------: | :---------------: | :-------------: |
+| xx | xx | xx | xx |
+
+### 8.2. Estações de Trabalho
+
+| **Equipamento** | **Valor** | **Custo Total** |
+| :-------------: | :-------: | :-------------: |
+| xx | xx | xx |
+
+### 8.3. Licenças
+
+### 8.4. Serviços
+
+### 8.5. Orçamento Final
+
+| **Área** | **Custo** |
+| :------: | :-------: |
+| xx | xx |
+
+## 9. Estratégia de Comunicação
+
+## 10. Referências Bibliográficas
