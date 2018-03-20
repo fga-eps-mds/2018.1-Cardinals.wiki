@@ -49,9 +49,11 @@ O propósito deste documento é aprensetar a plataforma ???? e determinar suas u
 
 ### 1.2. Escopo
 
-O ???? foi pensado com o propósito de ajudar gestores que querem acompanhar a produtividade de equipes e projetos que são gerenciados pela plataforma GitHub, com a finalidade de melhorar a produtividade das equipes através de dados que serão concedidos pela platarforma ????.
+O ???? foi pensado com o propósito de ajudar gestores que utilizam a metodologia ágil e querem acompanhar a produtividade de equipes e projetos que são gerenciados pela plataforma GitHub, com a finalidade de melhorar a produtividade das equipes e a qualidade dos projetos através de dados que serão concedidos pela platarforma ????. 
 
 ### 1.3. Visão Geral
+
+Este documento irá facilitar que o leitor tenha um bom entendimento e uma boa absorção das informações que serão mostradas, de forma bem estruturada e de fácil visualização. Sendo assim o documento irá aprensentar as finalidades e a motivação que inspiraram a prposta oferecida para a implementação da plataforma. Em segundo plano serão mostrados os envolvidos do projeto sendo eles a equipe responsável pela gestão, e a que será responsável pelo desenvolvimento do software
 
 # 2. Posicionamento
 
