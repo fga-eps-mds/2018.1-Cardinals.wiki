@@ -8,6 +8,7 @@
 # Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o) <br>
 1.1. [Propósito](#11-propósito)
+    
     O propósito deste documento é aprensetar a plataforma ???? e determinar sua ultilidade e suas funcionalidades, com isso serão relatadas de forma detalhada e objetiva todas as inovações e vantagens oferecidas pela aplicação através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimento da plataforma para os usuários e investidores que irão utilizá-la.
 
 1.2. [Escopo](#12-escopo)  
