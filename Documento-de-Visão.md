@@ -43,10 +43,11 @@
 # 1. Introdução
 ### 1.1. Objetivo
 
-O propósito deste documento é aprensetar a plataforma ???? e determinar suas ultilidades e funcionalidades, com isso serão relatadas de forma detalhada e objetiva todas as inovações e vantagens oferecidas pela aplicação através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimento da plataforma para os usuários e investidores que irão utilizá-la.
+O propósito deste documento é aprensetar a plataforma ???? e determinar suas ultilidades e funcionalidades, com isso serão relatadas de forma detalhada e objetiva, todas as inovações e vantagens oferecidas pela aplicação, através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimento da plataforma para os usuários e investidores que irão utilizá-la.
 
-## 1.2. Escopo
+### 1.2. Escopo
 
+O ???? foi pensado com o propósito de ajudar gestores que querem acompanhar a produtividade de equipes e projetos que são gerenciados pela plataforma GitHub na tomada de decisões, com a finalidade de melhorar a produtividade das equipes através de dados que serão concedidos pela platarforma ???? que foi pensada para isso.
 ## 1.3. Visão Geral
 
 # 2. Posicionamento
