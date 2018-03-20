@@ -8,6 +8,7 @@
 # Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o) <br>
 1.1. [Propósito](#11-propósito)
+
 1.2. [Escopo](#12-escopo)  
 1.3. [Visão Geral](#13-vis%C3%A3o-geral)
 2. [Posicionamento](#2-posicionamento)  
@@ -39,9 +40,9 @@
 8. [Referências Bibliográficas](#8-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 # 1. Introdução
-## 1.1. Propósito
+###1.1. Propósito
 
-    O propósito deste documento é aprensetar a plataforma ???? e determinar sua ultilidade e suas funcionalidades, com isso serão relatadas de forma detalhada e objetiva todas as inovações e vantagens oferecidas pela aplicação através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimento da plataforma para os usuários e investidores que irão utilizá-la.
+O propósito deste documento é aprensetar a plataforma ???? e determinar sua ultilidade e suas funcionalidades, com isso serão relatadas de forma detalhada e objetiva todas as inovações e vantagens oferecidas pela aplicação através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimento da plataforma para os usuários e investidores que irão utilizá-la.
 
 ## 1.2. Escopo
 
