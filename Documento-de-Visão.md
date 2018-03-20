@@ -1,8 +1,9 @@
 # Documento de Visão
 
 ## Histórico de Revisões
-| Data | Versão | Descrição | Autor |
-20/03/2018 | /./| Introdução | Lorrany dos Santos Azevedo |
+|| Data | Versão | Descrição | Autor |
+--------- | ------ | ------- | -------
+20/03/2018 | 0.1| Introdução | Lorrany dos Santos Azevedo |
 
 
 # Sumário
