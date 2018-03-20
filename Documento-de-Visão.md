@@ -12,9 +12,7 @@
 1.[Introdução](#1-introdu%C3%A7%C3%A3o)
 
 1.1. [Objetivo](#11-objetivo)
-
 1.2. [Escopo](#12-escopo)  
-
 1.3. [Visão Geral](#13-vis%C3%A3o-geral)
 
 2. [Posicionamento](#2-posicionamento)  
