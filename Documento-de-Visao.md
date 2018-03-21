@@ -4,9 +4,10 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-20/03/2018 | 0.1 | Criação do Documento | Mateus Augusto |
-20/03/2018 | 0.2 | Posicionamento | Mateus Augusto |
+20/03/2018 | 0.1.0 | Criação do Documento | Mateus Augusto |
+20/03/2018 | 0.2.0 | Posicionamento | Mateus Augusto |
 20/03/2018 | 0.2.1 | Descrição dos Envolvidos | Mateus Augusto |
+21/03/2018 | 0.2.2 | Descrição dos Envolvidos | Mateus Augusto |
 
 ------------------------------------------------------------
 
@@ -24,15 +25,14 @@
     2.3. [Descrição da posição do produto](#23-descri%C3%A7%C3%A3o-da-posi%C3%A7%C3%A3o-do-produto)  
 
 3. [Descrição das partes associadas e dos usuários](#3-descri%C3%A7%C3%A3o-das-partes-associadas-e-dos-usu%C3%A1rios)
-    
-    3.1. [Demográficos de mercado](#31-demogr%C3%A1ficos-de-mercado)  
-    3.2. [Resumo das partes associadas](#32-resumo-das-partes-associadas)  
-    3.3. [Resumo dos usuários](#33-resumo-dos-usu%C3%A1rios)  
-    3.4. [Ambiente de usuário](#34-ambiente-de-usu%C3%A1rios)  
-    3.5. [Perfis das partes associadas](#35-perfis-das-partes-associadas)  
-    3.6. [Perfis dos usuários](#36-perfis-dos-usu%C3%A1rios)  
-    3.7. [Necessidades principais das partes associadas ou dos usuários](#37-necessidades-principais-das-partes-associadas-ou-dos-usu%C3%A1rios)  
-    3.8. [Alternativas e Competição](#38-alternativas-e-competi%C3%A7%C3%A3o)  
+      
+    3.1. [Resumo das partes associadas](#31-resumo-das-partes-associadas)  
+    3.2. [Resumo dos usuários](#32-resumo-dos-usu%C3%A1rios)  
+    3.3. [Ambiente de usuário](#33-ambiente-de-usu%C3%A1rios)  
+    3.4. [Perfis das partes associadas](#34-perfis-das-partes-associadas)  
+    3.5. [Perfis dos usuários](#35-perfis-dos-usu%C3%A1rios)  
+    3.6. [Necessidades principais das partes associadas ou dos usuários](#36-necessidades-principais-das-partes-associadas-ou-dos-usu%C3%A1rios)  
+    3.7. [Alternativas e Competição](#37-alternativas-e-competi%C3%A7%C3%A3o)  
 
 4. [Visão geral do produto](#4-vis%C3%A3o-geral-do-produto)  
     
@@ -124,22 +124,55 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 
 ----------|-------------
 ----------|-------------     
-**Representantes** |       
-**Descrição** |    
-**Tipo** | 
-**Responsabilidades** |     
-**Critérios de Sucesso** | 
-**Envolvimento** |      
-**Produtos Liberados** |     
-**Comentários / Problemas** | 
+**Representantes** | [Lorrany Azevedo](https://github.com/lorryaze), [Gustavo Duarte](https://github.com/gustavoduartemoreira), [Mateus Augusto](https://github.com/Mateusas3s), [Matheus Gomes](https://github.com/matheusgomesf), [João Pedro](https://github.com/jpmartins201)
+**Descrição** | Desenvolvedores 
+**Tipo** | Grupo de Estudadntes da Faculdade do Gama (FGA), matriculados na disciplina de Métodos de Desenvolvimento de Software
+**Responsabilidades** | Elaborar documentação base sobre o contexto do projeto.
+Desenvolver o projeto.  
+**Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
+**Envolvimento** | Alto 
 
 ### 3.5.2 Equipe de Gestão de Projetos
+----------|-------------
+----------|-------------     
+**Representantes** | [Amanda Bezerra](https://github.com/amandabezerra), [Lucas Costa](https://github.com/lucasca73), [Miguel Nery](https://github.com/MiguelNery), [Marlon Mendes](https://github.com/marlonbymendes), [Guilherme da Luz](https://github.com/daluzguilherme)
+**Descrição** | Gerentes de Projeto 
+**Tipo** | Grupo de Estudadntes da Faculdade do Gama (FGA), matriculados na disciplina de ENgenharia de Produto de Software
+**Responsabilidades** | Gerenciar, supervisionar e manter a equipe de desenvolvimento a fim de que as metodologias ágeis sejam aplicadas e o produto seja entregue ao cliente no final.
+**Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
+**Envolvimento** | Alto 
 
-### 3.5.3 Orientadores
+### 3.5.3 Coaches
+----------|-------------
+----------|-------------     
+**Representantes** | [João Guilherme](#), [Sabryna](#)
+**Descrição** | Clientes
+**Tipo** | Estudadntes da Faculdade do Gama (FGA)
+**Responsabilidades** | Fazer o papel do cliente que demanda o produto.
+**Critérios de Sucesso** | Transmitir informações e requisitos necessários para a equipe de desenvolvimento e a equipe de gestão. 
+**Envolvimento** | Alto 
 
 ## 3.6. Perfis dos usuário
+### 3.6.1 Gestores de Projetos 
+----------|-------------
+----------|-------------     
+**Representantes** | Pessoas que realizam gestão de projetos ágeis
+**Descrição** | Gestores que desejam uma forma mais eficiente e automatizada de gerir projetos e equipes de desenvolvimento
+**Responsabilidades** | Dar feedback sobre a solução final em relação às funcionalidades de gestão na aplicação
+**Envolvimento** | Médio 
+
+### 3.6.1 Equipe de desenvolvimento
+----------|-------------
+----------|-------------     
+**Representantes** | Pessoas que desenvolvem projetos ágeis
+**Descrição** | Desenvolvedores que desejam um ambiante que os auxilie no processo de desenvolvimento de software
+**Responsabilidades** | Dar feedback sobre a solução final em relação às funcionalidades que auxiliam no processo de desenvolvimento
+**Envolvimento** | Médio
 
 ## 3.7. Necessidades principais dos usuários
+Necessidade | Prioridade | Preocupações | Solução Atual | Soluções Propostas     
+-- | -- | -- | -- | --              
+   |    |    |    | 
 
 ## 3.8. Alternativas e Concorrência
 
