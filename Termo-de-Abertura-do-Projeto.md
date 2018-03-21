@@ -33,9 +33,16 @@
 
 | Membro do Time | Papel |
 | :-------: | :---: |
-| Amanda | Devops|
-| Amanda | Devops|
-| Amanda | Devops|
+| Amanda Bezerra | Devops|
+| Guilherme da Luz| Scrum Master|
+| Lucas Costa| Arquiteura |
+| Marlon Mendes| Devops |
+| Miguel Nery| Arquitetura|
+| Lorrany Azevedo| Desenvolvedor|
+| Gustavo Duarte Moreira| Desenvolvedor|
+| Mateus Augusto Sousa e Silva| Desenvolvedor|
+| Matheus Gomes Ferreira| Desenvolvedor|
+| João Pedro de Aquino  | Desenvolvedor|
 
 ## 7. Prazo
 
