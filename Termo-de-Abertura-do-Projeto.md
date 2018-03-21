@@ -30,7 +30,7 @@
 ## 5. Escopo do Projeto
 
 ## 6. Equipe e Papéis
-
+descrição dos papéis...
 | Membro do Time | Papel |
 | :-------: | :---: |
 | Amanda Bezerra | Devops|
