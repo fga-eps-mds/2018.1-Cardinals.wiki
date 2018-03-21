@@ -96,16 +96,41 @@
 
 # 3. Descrição dos Envolvidos
 
-## 3.1. Demográficos de mercado
+## 3.1. Resumo das partes associadas
 
-## 3.2. Resumo das partes associadas|
+Nome | Descrição| Responsabilidades
+----------|-------|-------------        
+Equipe de Desenvolvimento|Estudantes da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília |Participar ativamente no processo de desenvolvimento do software estabelecido como proposta de solução.        
+Equipe de gestão de projeto|Estudantes da disciplina de Engenharia de Produto de Software|Gerenciar a equipe de desenvolvimento.   
+Equipe de avaliação e suporte|Professor e Coaches das disciplinas MDS e EPS|Avaliar e auxiliar as equipes de gestão e desenvolvimento    
+Clientes|Coaches|Prover as informações para o levantamento de requisitos.
 
 ## 3.3. Resumo dos usuários
 
+Nome | Descrição
+----------|-------       
+Gestor de projeto| Indivíduo que deseja monitorar e acompanhar o desenvolvimento de equipes e projetos.   
+Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir a equipe e o desenvolvimento do projeto
+
 ## 3.4. Ambiente de usuário
+
+<p align="justify">O software poderá ser utilizado por meio de navegadores como:</p>
+* Google Chrome;
+* Mozilla Firefox;
 
 ## 3.5. Perfis das partes associadas
 ### 3.5.1 Equipe de Desenvolvimento
+
+----------|-------------
+----------|-------------     
+**Representantes** |       
+**Descrição** |    
+**Tipo** | 
+**Responsabilidades** |     
+**Critérios de Sucesso** | 
+**Envolvimento** |      
+**Produtos Liberados** |     
+**Comentários / Problemas** | 
 
 ### 3.5.2 Equipe de Gestão de Projetos
 
