@@ -8,6 +8,8 @@
 20/03/2018 | 0.2.0 | Posicionamento | Mateus Augusto |
 20/03/2018 | 0.2.1 | Descrição dos Envolvidos | Mateus Augusto |
 21/03/2018 | 0.2.2 | Descrição dos Envolvidos | Mateus Augusto |
+21/03/2018 | 0.2.3 | Descrição dos Envolvidos | Mateus Augusto |
+
 
 ------------------------------------------------------------
 
@@ -24,15 +26,15 @@
     2.2. [Descrição do problema](#22-descri%C3%A7%C3%A3o-do-problema)  
     2.3. [Descrição da posição do produto](#23-descri%C3%A7%C3%A3o-da-posi%C3%A7%C3%A3o-do-produto)  
 
-3. [Descrição das partes associadas e dos usuários](#3-descri%C3%A7%C3%A3o-das-partes-associadas-e-dos-usu%C3%A1rios)
+3. [Descrição dos Envolvidos](#3-descri%C3%A7%C3%A3o-das-partes-associadas-e-dos-usu%C3%A1rios)
       
     3.1. [Resumo das partes associadas](#31-resumo-das-partes-associadas)  
     3.2. [Resumo dos usuários](#32-resumo-dos-usu%C3%A1rios)  
     3.3. [Ambiente de usuário](#33-ambiente-de-usu%C3%A1rios)  
     3.4. [Perfis das partes associadas](#34-perfis-das-partes-associadas)  
     3.5. [Perfis dos usuários](#35-perfis-dos-usu%C3%A1rios)  
-    3.6. [Necessidades principais das partes associadas ou dos usuários](#36-necessidades-principais-das-partes-associadas-ou-dos-usu%C3%A1rios)  
-    3.7. [Alternativas e Competição](#37-alternativas-e-competi%C3%A7%C3%A3o)  
+    3.6. [Necessidades principais dos usuários](#36-necessidades-principais-dos-usu%C3%A1rios)  
+    3.7. [Alternativas e Concorrência](#37-alternativas-e-concorrencia)  
 
 4. [Visão geral do produto](#4-vis%C3%A3o-geral-do-produto)  
     
@@ -170,11 +172,25 @@ Desenvolver o projeto.
 **Envolvimento** | Médio
 
 ## 3.7. Necessidades principais dos usuários
-Necessidade | Prioridade | Preocupações | Solução Atual | Soluções Propostas     
+Necessidade | Prioridade | Preocupações | Soluções Propostas     
 -- | -- | -- | -- | --              
-   |    |    |    | 
+Mapear tempo de issues  |  Alta  |  Mapear tempo em que as issues ficam abertas  | Criar uma funcionalidade que mapeie o tempo em que uma issue fica aberta e apresentar essa informação ao usuário
+Mapear Pareamento  |  Alta  |  Mapear comtribuições que foram feitas ao longo do projeto de forma pareada  | Criar uma funcionalidade que mapeie os pareamentos e mostre essa informação para o usuário
+Gerenciar alterações e manipulações nas branchs  |  Alta  |  Verificar se durante o projeto a equipe seguiu a política de branchs  | Criar uma funcionalidade que gerencia as alterações nas branchs verificando se há um segmento da política de branch defeinida
+Gerenciar pull requests  |  Alta  | Gerenciar se há um segmento da política de pull request | Criar uma funcionalidade que gerencie se a equipe está seguindo a política de pull request definida
+Indicadores de práticas ágeis  |  Alta  | Mapear se há indicadores que identificam o segmento do projeto segundo as práticas ágeis | Criar uma funcionalidade que mapeie o projeto e defina indicadores que sirva para verificar se o projeto está se desenvolvendo de acordo com as práticas ágeis
+Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear se existem ferramentas que automatizem tarefas no projeto em relação a teste, integração contínua, qualidade de código, ambiente de desenvolvimento etc | Criar uma funcionalidade que mapeie se existem essas ferramentas de automatização
 
 ## 3.8. Alternativas e Concorrência
+
+### 3.7.1. Jira
+<p align="justify">O Jira é um software utilizado para avaliação e planejamento de projetos que utilizam metodologia ágil. Essa aplicação proporciona planejamento de sprints, distribuição de tarefas, discussão do trabalho, visualização em tempo real do desempenho, entre outros. Além disso, é um software vastamente utilizado por grandes empresas no cenário mundial. Entretanto, para se adquirir esta aplicação, é pago um valor mensal, proporcional ao tamanho da equipe a utilizá-lo.</p>
+
+### 3.7.2 Active Collab
+<p align="justify">É um software baseado no Jira, com o design e funcionalidades quase idênticas a ele. É uma versão mais simplificada, trazendo como principal crítica ao Jira a parte burocrática para utilização prática em projetos(muitas funcionalidades, o que deixa o usuário do produto “perdido”). Também é uma ferramenta paga.</p>
+
+### 3.7.3 ZenHub
+<p align="justify">É uma ferramenta que visa melhorar o planejamento e desempenho de equipes que utilizam metodologias ágeis. Uma de suas vantagens é que é um software gratuito e se integra diretamente ao GitHub, de maneira simples. Entretanto, o software não possui uma disposição limpa de resultados para que o gerente do projeto possa avaliar o andamento.</p>
 
 # 4. Visão geral do produto
 ## 4.1. Perspectiva do produto
