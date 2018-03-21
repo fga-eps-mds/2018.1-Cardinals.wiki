@@ -31,14 +31,11 @@
 
 ## 6. Equipe e Papéis
 
-| Papel | Responsabilidade |
-| :---: | :--------------: |
-| xx | xx |
-
-
 | Membro do Time | Papel |
 | :-------: | :---: |
-| xx | xx |
+| Amanda | Devops|
+| Amanda | Devops|
+| Amanda | Devops|
 
 ## 7. Prazo
 
