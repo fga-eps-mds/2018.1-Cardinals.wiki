@@ -4,7 +4,12 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-20/03/2018 | 0.1.0 | Criação do Documento | Mateus Augusto |
+20/03/2018 | 0.1.0 | Introdução | Lorrany Azevedo |
+20/03/2018 | 0.1.1 | Objetivo | Lorrany Azevedo |
+20/03/2018 | 0.1.2 | Escopo | Lorrany Azevedo |
+20/03/2018 | 0.1.3 | Referências | Lorrany Azevedo |
+20/03/2018 | 0.1.4 | Visão Geral | Lorrany Azevedo |
+20/03/2018 | 0.2.0 | Posicionamento | Mateus Augusto |
 20/03/2018 | 0.2.0 | Posicionamento | Mateus Augusto |
 20/03/2018 | 0.2.1 | Descrição dos Envolvidos | Mateus Augusto |
 21/03/2018 | 0.2.2 | Descrição dos Envolvidos | Mateus Augusto |
@@ -15,19 +20,20 @@
 
 # Sumário
 1. [Introdução](#1-introducao)
-    
+
     1.1. [Objetivo](#11-objetivo)  
     1.2. [Escopo](#12-escopo)  
-    1.3. [Visão Geral](#13-visao-geral)  
+    1.3. [Referências](#13-Referências)  
+    1.4. [Visão Geral](#14-visao-geral)
 
 2. [Posicionamento](#2-posicionamento)  
-    
+
     2.1. [Oportunidade de Negócio](#21-oportunidade-de-neg%C3%B3cio)  
     2.2. [Descrição do problema](#22-descri%C3%A7%C3%A3o-do-problema)  
     2.3. [Descrição da posição do produto](#23-descri%C3%A7%C3%A3o-da-posi%C3%A7%C3%A3o-do-produto)  
 
 3. [Descrição dos Envolvidos](#3-descri%C3%A7%C3%A3o-das-partes-associadas-e-dos-usu%C3%A1rios)
-      
+
     3.1. [Resumo das partes associadas](#31-resumo-das-partes-associadas)  
     3.2. [Resumo dos usuários](#32-resumo-dos-usu%C3%A1rios)  
     3.3. [Ambiente de usuário](#33-ambiente-de-usu%C3%A1rios)  
@@ -37,20 +43,20 @@
     3.7. [Alternativas e Concorrência](#37-alternativas-e-concorrencia)  
 
 4. [Visão geral do produto](#4-vis%C3%A3o-geral-do-produto)  
-    
+
     4.1. [Perspectiva do produto](#41-perspectiva-do-produto)  
     4.2. [Resumo de recursos](#42-resumo-de-recursos)  
 
 5. [Recursos do produto](#5-recursos-do-produto)  
 
 6. [Restrições](#6-restri%C3%A7%C3%B5es)
-    
+
     6.1. [Restrições de Implementação](#61-restri%C3%A7%C3%B5es-de-implementa%C3%A7%C3%A3o)  
     6.2. [Restrições de Tempo](#62-restri%C3%A7%C3%B5es-de-tempo)  
     6.3. [Restrições de Escopo](#63-restri%C3%A7%C3%A3o-do-escopo)
 
 7. [Outros requisitos do produto](#7-outros-requisitos-do-produto)
-    
+
     7.1. [Requisitos de usuabilidade](#71-requisitos-de-usuabilidade)  
     7.2. [Requisitos do sistema](#72-requisitos-de-sistema)  
     7.3. [Requisitos de desempenho](#73-requisitos-de-desempenho)  
@@ -62,15 +68,23 @@
 
 ### 1.1. Objetivo
 
-
+O propósito deste documento é aprensetar a plataforma Falko e determinar suas ultilidades e funcionalidades, com isso serão relatadas de forma detalhada e objetiva, todas as inovações e vantagens oferecidas pela aplicação, através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimentoda plataforma para os usuários e investidores que irão utilizá-la.
 
 ### 1.2. Escopo
 
+O Falko foi pensado com o objetivo de ajudar membros de equipes que utilizam a metodologia ágil, em particular os gestores, que querem acompanhar o trabalho das pessoas em um nível indidual, em um nível de repósitorio e a nível de boas práticas de engenharia de software em projetos quesão gerenciados pela plataforma GitHub. Isso se dá com o intuito de melhorar a produtividade das equipes e a qualidade dos projetos, sendo assim os gestores e as equipes poderão fazer uma análise baseada em dados do GitHub e outras ferramentas associadas, para otimizar os processos e gerenciamento dos mesmos.
 
+### 1.3. Referências
 
-### 1.3. Visão Geral
+IBM Knowledge Center - Documento de Visão: A estrutura de tópicos do documento de visão. Disponível em: https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.htm. Acesso em: .20 mar. 2018;
 
+Wikipédia - Documento de Visão.  
+Disponível em:  
+https://pt.wikipedia.org/wiki/Documento_de_vis%C3%A3o. Acesso em: .20 mar. 2018;
 
+### 1.4. Visão Geral
+
+Este documento irá facilitar que o leitor tenha um bom entendimento e uma boa absorção das informações que serão mostradas, de forma bem estruturada e de fácil visualização. Sendo assim o documento irá aprensentar as finalidades e a motivação, que inspiraram a proposta oferecida para a implementação da plataforma. Em segundo plano, serão apresentadas as funções do produto, as problemáticas, os envolvidos no projeto, sendo eles a equipe responsável pela gestão e a responsável pelo desenvolvimento do software.
 
 # 2. Posicionamento
 
@@ -86,13 +100,13 @@
 **Cujo impacto é** | queda da eficiência das equipes
 **Uma boa solução seria** | uma plataforma web de código aberto e gratuito capaz de fornecer métricas e indicadores, gerenciar e monitorar as equipes e projetos.
 
- 
+
 ## 2.3. Descrição da posição do produto
 ---------|-------------
 ----------|-------------
 **Para** | os gestores de projetos que utilizam a metodologia ágil
-**Que** | desejam tornar a gerência de projetos mais eficaz 
-**????**  | é uma aplicação web de código aberto e gratuita 
+**Que** | desejam tornar a gerência de projetos mais eficaz
+**????**  | é uma aplicação web de código aberto e gratuita
 **Que** | torna mais eficiente a o acompanhamento de projetos e organização das equipes
 **Diferente** | de outras aplicações web como GitHub e GitLab
 **Nosso produto** | oferecerá mais recursos para incadores e métricas de forma mais automatizada.
@@ -127,21 +141,21 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 ----------|-------------
 ----------|-------------     
 **Representantes** | [Lorrany Azevedo](https://github.com/lorryaze), [Gustavo Duarte](https://github.com/gustavoduartemoreira), [Mateus Augusto](https://github.com/Mateusas3s), [Matheus Gomes](https://github.com/matheusgomesf), [João Pedro](https://github.com/jpmartins201)
-**Descrição** | Desenvolvedores 
+**Descrição** | Desenvolvedores
 **Tipo** | Grupo de Estudadntes da Faculdade do Gama (FGA), matriculados na disciplina de Métodos de Desenvolvimento de Software
 **Responsabilidades** | Elaborar documentação base sobre o contexto do projeto.Desenvolver o projeto.  
 **Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
-**Envolvimento** | Alto 
+**Envolvimento** | Alto
 
 ### 3.4.2 Equipe de Gestão de Projetos
 ----------|-------------
 ----------|-------------     
 **Representantes** | [Amanda Bezerra](https://github.com/amandabezerra), [Lucas Costa](https://github.com/lucasca73), [Miguel Nery](https://github.com/MiguelNery), [Marlon Mendes](https://github.com/marlonbymendes), [Guilherme da Luz](https://github.com/daluzguilherme)
-**Descrição** | Gerentes de Projeto 
+**Descrição** | Gerentes de Projeto
 **Tipo** | Grupo de Estudadntes da Faculdade do Gama (FGA), matriculados na disciplina de ENgenharia de Produto de Software
 **Responsabilidades** | Gerenciar, supervisionar e manter a equipe de desenvolvimento a fim de que as metodologias ágeis sejam aplicadas e o produto seja entregue ao cliente no final.
 **Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
-**Envolvimento** | Alto 
+**Envolvimento** | Alto
 
 ### 3.4.3 Coaches
 ----------|-------------
@@ -150,17 +164,17 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 **Descrição** | Clientes
 **Tipo** | Estudadntes da Faculdade do Gama (FGA)
 **Responsabilidades** | Fazer o papel do cliente que demanda o produto.
-**Critérios de Sucesso** | Transmitir informações e requisitos necessários para a equipe de desenvolvimento e a equipe de gestão. 
-**Envolvimento** | Alto 
+**Critérios de Sucesso** | Transmitir informações e requisitos necessários para a equipe de desenvolvimento e a equipe de gestão.
+**Envolvimento** | Alto
 
 ## 3.5. Perfis dos usuário
-### 3.5.1 Gestores de Projetos 
+### 3.5.1 Gestores de Projetos
 ----------|-------------
 ----------|-------------     
 **Representantes** | Pessoas que realizam gestão de projetos ágeis
 **Descrição** | Gestores que desejam uma forma mais eficiente e automatizada de gerir projetos e equipes de desenvolvimento
 **Responsabilidades** | Dar feedback sobre a solução final em relação às funcionalidades de gestão na aplicação
-**Envolvimento** | Médio 
+**Envolvimento** | Médio
 
 ### 3.5.2 Equipe de desenvolvimento
 ----------|-------------
@@ -220,4 +234,3 @@ Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear s
 
 
 # 8. Referências Bibliográficas
-
