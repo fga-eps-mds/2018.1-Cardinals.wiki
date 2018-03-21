@@ -108,33 +108,32 @@ Equipe de gestão de projeto|Estudantes da disciplina de Engenharia de Produto d
 Equipe de avaliação e suporte|Professor e Coaches das disciplinas MDS e EPS|Avaliar e auxiliar as equipes de gestão e desenvolvimento    
 Clientes|Coaches|Prover as informações para o levantamento de requisitos.
 
-## 3.3. Resumo dos usuários
+## 3.2. Resumo dos usuários
 
 Nome | Descrição
 ----------|-------       
 Gestor de projeto| Indivíduo que deseja monitorar e acompanhar o desenvolvimento de equipes e projetos.   
 Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir a equipe e o desenvolvimento do projeto
 
-## 3.4. Ambiente de usuário
+## 3.3. Ambiente de usuário
 
 <p align="justify">O software poderá ser utilizado por meio de navegadores como:</p>
 * Google Chrome;
 * Mozilla Firefox;
 
-## 3.5. Perfis das partes associadas
-### 3.5.1 Equipe de Desenvolvimento
+## 3.4. Perfis das partes associadas
+### 3.4.1 Equipe de Desenvolvimento
 
 ----------|-------------
 ----------|-------------     
 **Representantes** | [Lorrany Azevedo](https://github.com/lorryaze), [Gustavo Duarte](https://github.com/gustavoduartemoreira), [Mateus Augusto](https://github.com/Mateusas3s), [Matheus Gomes](https://github.com/matheusgomesf), [João Pedro](https://github.com/jpmartins201)
 **Descrição** | Desenvolvedores 
 **Tipo** | Grupo de Estudadntes da Faculdade do Gama (FGA), matriculados na disciplina de Métodos de Desenvolvimento de Software
-**Responsabilidades** | Elaborar documentação base sobre o contexto do projeto.
-Desenvolver o projeto.  
+**Responsabilidades** | Elaborar documentação base sobre o contexto do projeto.Desenvolver o projeto.  
 **Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
 **Envolvimento** | Alto 
 
-### 3.5.2 Equipe de Gestão de Projetos
+### 3.4.2 Equipe de Gestão de Projetos
 ----------|-------------
 ----------|-------------     
 **Representantes** | [Amanda Bezerra](https://github.com/amandabezerra), [Lucas Costa](https://github.com/lucasca73), [Miguel Nery](https://github.com/MiguelNery), [Marlon Mendes](https://github.com/marlonbymendes), [Guilherme da Luz](https://github.com/daluzguilherme)
@@ -144,7 +143,7 @@ Desenvolver o projeto.
 **Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
 **Envolvimento** | Alto 
 
-### 3.5.3 Coaches
+### 3.4.3 Coaches
 ----------|-------------
 ----------|-------------     
 **Representantes** | [João Guilherme](#), [Sabryna](#)
@@ -154,8 +153,8 @@ Desenvolver o projeto.
 **Critérios de Sucesso** | Transmitir informações e requisitos necessários para a equipe de desenvolvimento e a equipe de gestão. 
 **Envolvimento** | Alto 
 
-## 3.6. Perfis dos usuário
-### 3.6.1 Gestores de Projetos 
+## 3.5. Perfis dos usuário
+### 3.5.1 Gestores de Projetos 
 ----------|-------------
 ----------|-------------     
 **Representantes** | Pessoas que realizam gestão de projetos ágeis
@@ -163,7 +162,7 @@ Desenvolver o projeto.
 **Responsabilidades** | Dar feedback sobre a solução final em relação às funcionalidades de gestão na aplicação
 **Envolvimento** | Médio 
 
-### 3.6.1 Equipe de desenvolvimento
+### 3.5.2 Equipe de desenvolvimento
 ----------|-------------
 ----------|-------------     
 **Representantes** | Pessoas que desenvolvem projetos ágeis
@@ -171,9 +170,9 @@ Desenvolver o projeto.
 **Responsabilidades** | Dar feedback sobre a solução final em relação às funcionalidades que auxiliam no processo de desenvolvimento
 **Envolvimento** | Médio
 
-## 3.7. Necessidades principais dos usuários
+## 3.6. Necessidades principais dos usuários
 Necessidade | Prioridade | Preocupações | Soluções Propostas     
--- | -- | -- | -- | --              
+--|--|--|--           
 Mapear tempo de issues  |  Alta  |  Mapear tempo em que as issues ficam abertas  | Criar uma funcionalidade que mapeie o tempo em que uma issue fica aberta e apresentar essa informação ao usuário
 Mapear Pareamento  |  Alta  |  Mapear comtribuições que foram feitas ao longo do projeto de forma pareada  | Criar uma funcionalidade que mapeie os pareamentos e mostre essa informação para o usuário
 Gerenciar alterações e manipulações nas branchs  |  Alta  |  Verificar se durante o projeto a equipe seguiu a política de branchs  | Criar uma funcionalidade que gerencia as alterações nas branchs verificando se há um segmento da política de branch defeinida
@@ -181,7 +180,7 @@ Gerenciar pull requests  |  Alta  | Gerenciar se há um segmento da política de
 Indicadores de práticas ágeis  |  Alta  | Mapear se há indicadores que identificam o segmento do projeto segundo as práticas ágeis | Criar uma funcionalidade que mapeie o projeto e defina indicadores que sirva para verificar se o projeto está se desenvolvendo de acordo com as práticas ágeis
 Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear se existem ferramentas que automatizem tarefas no projeto em relação a teste, integração contínua, qualidade de código, ambiente de desenvolvimento etc | Criar uma funcionalidade que mapeie se existem essas ferramentas de automatização
 
-## 3.8. Alternativas e Concorrência
+## 3.7. Alternativas e Concorrência
 
 ### 3.7.1. Jira
 <p align="justify">O Jira é um software utilizado para avaliação e planejamento de projetos que utilizam metodologia ágil. Essa aplicação proporciona planejamento de sprints, distribuição de tarefas, discussão do trabalho, visualização em tempo real do desempenho, entre outros. Além disso, é um software vastamente utilizado por grandes empresas no cenário mundial. Entretanto, para se adquirir esta aplicação, é pago um valor mensal, proporcional ao tamanho da equipe a utilizá-lo.</p>
