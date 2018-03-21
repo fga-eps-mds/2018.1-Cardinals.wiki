@@ -6,6 +6,7 @@
 --------- | ------ | ------- | -------
 20/03/2018 | 0.1 | Criação do Documento | Mateus Augusto |
 20/03/2018 | 0.2 | Posicionamento | Mateus Augusto |
+20/03/2018 | 0.2.1 | Descrição dos Envolvidos | Mateus Augusto |
 
 ------------------------------------------------------------
 
