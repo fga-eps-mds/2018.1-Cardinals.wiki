@@ -14,7 +14,8 @@
 20/03/2018 | 0.2.1 | Descrição dos Envolvidos | Mateus Augusto |
 21/03/2018 | 0.2.2 | Descrição dos Envolvidos | Mateus Augusto |
 21/03/2018 | 0.2.3 | Descrição dos Envolvidos | Mateus Augusto |
-
+22/03/2018 | 0.2.4 | Perspectiva do produto | Gustavo Duarte Moreira |
+22/03/2018 | 0.2.5 | Recursos do produto | Gustavo Duarte Moreira |
 
 ------------------------------------------------------------
 
@@ -207,12 +208,19 @@ Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear s
 
 # 4. Visão geral do produto
 ## 4.1. Perspectiva do produto
-
+<p align="justify"> A plataforma irá fornecer informações em tempo real para gestores e clientes, auxiliando na analíse de desempenho da equipe e do andamento do desenvolvimento dos projetos. Ela irá oferecer um painel de indicadores que centralizará as informações necessárias para o acompanhamento de projetos desenvolvidos com metodologia ágil. 
 
 ## 4.2. Resumo de recursos
 
 # 5. Recursos do produto
-
+   * Vizualização do andamento dos projetos;
+   * Consolidação de dados do github;
+   * Notificação de usuários;
+   * Painel de Controle customizável;
+   * Fornecer relatórios de desempenho;
+   * Gerenciamento de política de *branchs* e *pull requests*;
+   * Relatórios de *issues* e pareamento; 
+   * Fornecer indicadores de práticas ágeis.
 # 6. Restrições
 
 ## 6.1 Restrições de Implementação
