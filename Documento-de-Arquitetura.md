@@ -83,7 +83,12 @@ As ferramentas de desenvolvimento serão:</p>
 
 # 4. Visão Lógica
 ## 4.1 Visão Geral
-<p align="justify"> </p>
+<p align="justify"> Design Responsivo é uma técnica de estruturação HTML e CSS, em que o site se adapta ao browser do usuário sem precisar definir diversas folhas de estilos para cada resolução.
+Na arquitetura MTV, os dados serão lidos, escritos e validados na camada Model. Tudo que diz respeito aos dados serão tratados aqui. Por exemplo a validação dos dados de login do usuário será feita na Model. A camada Template, é a camada responsável por “comunicar-se com o usuário”. É onde as funcionalidades são mostradas na tela, usualmente é feita em XML ou HTML. E o por fim, a View que é responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual template será mostrado ao usuário.</p>
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2018.1-Cardinals/imagens/django-mtv.jpeg" alt="Django framework">
+<p>Figura 2 </p>
+<p>Fonte: https://pt.slideshare.net/AnushaChickermane/saasy-maps </p>
 
 
 
