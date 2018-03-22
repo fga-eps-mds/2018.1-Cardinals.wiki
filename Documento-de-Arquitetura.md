@@ -50,7 +50,11 @@
 <p align="justify"></p>
 
 # 2. Representação da Arquitetura
-<p align="justify"></p>
+<p align="justify">Nosso projeto utilizará a arquitetura MTV (model, template, view), que trata-se de um padrão de arquitetura de software baseada na MVC mas adaptada pela framework Django. Ela separa a aplicação em 3 camadas tal como a tradicional MVC. A camada Model que manipula dos dados, a Template, onde há a interação com o usuário e a View, onde ficam as ações e trata as requisições do usuário</p>
+<img src="" alt="MTV">
+<p>Figura 1</p>
+<p>Fonte: https://pt.slideshare.net/CursosDevcode/fundamentos-dj-45913014</p>
+
 
 
 # 3. Metas e Restrições da Arquitetura
