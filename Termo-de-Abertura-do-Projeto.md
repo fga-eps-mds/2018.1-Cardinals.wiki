@@ -8,9 +8,6 @@
 ## Sumário
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
 2. [Descrição do Projeto](#2-descri%C3%A7%C3%A3o-do-projeto)
-
-O Cardinals é uma aplicação web para gestão de equipes ágeis. O objetivo do Cardinals é auxiliar membros de equipes ágeis, em particular os gestores, a monitorar o desenvolvimento de projetos a partir de informações que estão bem próximas do desenvolvimento: o próprio Git. Os projetos serão monitorados em níveis de repositório, pessoas e de boas práticas da engenharia de software.
-
 3. [Propósito do Projeto](#3-propósito-do-projeto)
 4. [Oportunidade de Negócio](#4-oportunidade-de-neg%C3%B3cio)
 5. [Escopo do Projeto](#5-escopo-do-projeto)
@@ -25,6 +22,8 @@ O Cardinals é uma aplicação web para gestão de equipes ágeis. O objetivo do
 ## 1. Introdução
 
 ## 2. Descrição do Projeto
+
+O Cardinals é uma aplicação web para gestão de equipes ágeis. O objetivo do Cardinals é auxiliar membros de equipes ágeis, em particular os gestores, a monitorar o desenvolvimento de projetos a partir de informações que estão bem próximas do desenvolvimento: o próprio Git. Os projetos serão monitorados em níveis de repositório, pessoas e de boas práticas da engenharia de software.
 
 ## 3. Propósito do Projeto
 
