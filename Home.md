@@ -1,5 +1,5 @@
-# Projeto Falko
-<p align="justify">Bem vindo ao Falko, projeto criado pelos alunos das disciplinas de Métodos de Desenvolvimento de Software e Engenharia de Produto de Software da Universidade de Brasília, Campus Gama (FGA).</p>
+# Projeto Cardinals
+<p align="justify">Bem vindo ao Cardinals, projeto criado pelos alunos das disciplinas de Métodos de Desenvolvimento de Software e Engenharia de Produto de Software da Universidade de Brasília, Campus Gama (FGA).</p>
 
 
 ## Equipe de Gerenciamento
