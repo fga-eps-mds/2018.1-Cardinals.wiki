@@ -48,6 +48,8 @@ descrição dos papéis...
 
 ## 7. Prazo
 
+O projeto está previsto para ser desenvolvido do dia 05/03/2018 até o dia 09/07/2018. Entre este intervalo de tempo destaca-se os dias 19/04, a primeira release, e o dia 09/06, a segunda release. Internamente a equipe se organiza por meio de sprints, onde cada sprint tem duração de 7 dias. A primeira sprint (sprint 0) se dá entre os dias 05/03 e 12/03 e a última sprint (sprint 17) prevista se dá entre os dias 02/07 e 06/07, ou seja, dezoito (18) sprints estão previstas. Todas estas datas se referem ao ano de 2018.
+
 ## 8. Custo
 
 ### 8.1. Recursos Humanos
