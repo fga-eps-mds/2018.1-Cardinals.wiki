@@ -26,13 +26,19 @@
 O Cardinals é uma aplicação web para gestão de equipes ágeis. O objetivo do Cardinals é auxiliar membros de equipes ágeis, em particular os gestores, a monitorar o desenvolvimento de projetos a partir de informações que estão bem próximas do desenvolvimento: o próprio Git. Os projetos serão monitorados em níveis de repositório, pessoas e de boas práticas da engenharia de software.
 
 ## 3. Propósito do Projeto
+O propósito do Cardinals é facilitar a tarefa de gerir um projeto de software, fornecendo atalhos para indicativos presentes no repositório. Com Cardinals, se torna simples e objetivo monitorar o desempenho individual de membros da equipe de desenvolvimento, checar a qualidade do repositório sob os parâmetros open source, e, ainda, gerar relatórios completos para facilitar a vida do gestor.
 
 ## 4. Oportunidade de Negócio
 
 ## 5. Escopo do Projeto
 
 ## 6. Equipe e Papéis
-descrição dos papéis...
+
+Devops: Lida com processos operacionais do ciclo de vida do desenvolvimento do projeto.
+Arquitetura: Modela, desenvolve e refina a arquitetura geral do projeto.
+Scrum Master: Coordena e zela pelo cumprimento das práticas ágeis dentro da equipe.
+Desenvolvedor: Desenvolve a solução proposta pelo projeto.
+
 | Membro do Time | Papel |
 | :-------: | :---: |
 | Amanda Bezerra | Devops|
