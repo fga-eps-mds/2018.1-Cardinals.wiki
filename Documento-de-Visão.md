@@ -72,7 +72,7 @@ O propósito deste documento é aprensetar a plataforma Falko e determinar suas 
 
 ### 1.2. Escopo
 
-O Falko foi pensado com o objetivo de ajudar membros de equipes que utilizam a metodologia ágil, em particular os gestores, que querem acompanhar o trabalho das pessoas em um nível indidual, em um nível de repósitorio e a nível de boas práticas de engenharia de software em projetos quesão gerenciados pela plataforma GitHub. Isso se dá com o intuito de melhorar a produtividade das equipes e a qualidade dos projetos, sendo assim os gestores e as equipes poderão fazer uma análise baseada em dados do GitHub e outras ferramentas associadas, para otimizar os processos e gerenciamento dos mesmos.
+A plataforma Cardinals foi pensada   com o objetivo de ajudar membros de equipes que utilizam a metodologia ágil, em particular os gestores, que querem acompanhar o trabalho das pessoas em um nível indidual, em um nível de repósitorio e a nível de boas práticas de engenharia de software em projetos quesão gerenciados pela plataforma GitHub. Isso se dá com o intuito de melhorar a produtividade das equipes e a qualidade dos projetos, sendo assim os gestores e as equipes poderão fazer uma análise baseada em dados do GitHub e outras ferramentas associadas, para otimizar os processos e gerenciamento dos mesmos.
 
 ### 1.3. Referências
 
@@ -207,7 +207,7 @@ Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear s
 
 # 4. Visão geral do produto
 ## 4.1. Perspectiva do produto
-<p align="justify"> A plataforma irá fornecer informações em tempo real para gestores e clientes, auxiliando na analíse de desempenho da equipe e do andamento do desenvolvimento dos projetos. Ela irá oferecer um painel de indicadores que centralizará as informações necessárias para o acompanhamento de projetos desenvolvidos com metodologia ágil. 
+<p align="justify"> A plataforma irá fornecer informações em tempo real para gestores e clientes, auxiliando na analíse de desempenho da equipe e do andamento do desenvolvimento dos projetos. Ela irá oferecer um painel de indicadores que centralizará as informações necessárias para o acompanhamento de projetos desenvolvidos com metodologia ágil.
 
 ## 4.2. Resumo de recursos
 
@@ -218,12 +218,12 @@ Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear s
    * Painel de Controle customizável;
    * Fornecer relatórios de desempenho;
    * Gerenciamento de política de *branchs* e *pull requests*;
-   * Relatórios de *issues* e pareamento; 
+   * Relatórios de *issues* e pareamento;
    * Fornecer indicadores de práticas ágeis.
 # 6. Restrições
 
 ## 6.1 Restrições de Implementação
-   
+
    *O sistema deverá possuir uma API para consumir os dados referente à projetos do GitHub.
    *O produto deve seguir a utilização de microserviços.
 
