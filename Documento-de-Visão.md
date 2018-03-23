@@ -223,10 +223,17 @@ Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear s
 # 6. Restrições
 
 ## 6.1 Restrições de Implementação
+   
+   *O sistema deverá possuir uma API para consumir os dados referente à projetos do GitHub.
+   *O produto deve seguir a utilização de microserviços.
 
 ## 6.2 Restrições de Tempo
 
+   *O produto deve estar com uma versão estavel ate a Release 1(19/04), e deve estar pronto até a Release 2
+
 ## 6.3 Restrição do Escopo
+
+   *O produto deve atender à principio apenas à projetos escritos em Django, Python.
 
 # 7. Outros requisitos do produto
 ## 7.1. Requisitos de usuabilidade
@@ -243,3 +250,4 @@ Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear s
 # 8. Referências Bibliográficas
 
 + FUNPAR.UFPR.com. Artefato: Documento de Visão. Disponível em: http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision_sp.htm. Acesso em 22 de Março de 2018.
++FUNPAR.UFPR.com. Artefato: Documento de Visão. Disponível em: http://www.funpar.ufpr.br:8080/rup/examples/csports/ex_vision.htm#Constraints .Acesso em 23 de Março de 2018.
