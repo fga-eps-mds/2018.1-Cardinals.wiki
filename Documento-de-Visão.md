@@ -21,8 +21,8 @@
 21/03/2018 | 0.3.3 | Ambiente de usuários | Mateus Augusto |
 22/03/2018 | 0.3.4 | Perfis das partes associadas | Mateus Augusto |
 23/03/2018 | 0.3.5 | Perfis dos usuários | Mateus Augusto |
-22/03/2018 | 0.3.6 | Necessidades principais dos usuários | Mateus Augusto |
-22/03/2018 | 0.3.7 | Alternativas e Concorrência | Mateus Augusto |
+23/03/2018 | 0.3.6 | Necessidades principais dos usuários | Mateus Augusto |
+23/03/2018 | 0.3.7 | Alternativas e Concorrência | Mateus Augusto |
 22/03/2018 | 0.4.0 | Visão  Geral do produto | Gustavo Duarte Moreira |
 22/03/2018 | 0.4.1 | Perspectiva do produto | Gustavo Duarte Moreira |
 22/03/2018 | 0.5.0 | Recursos do produto | Gustavo Duarte Moreira |
