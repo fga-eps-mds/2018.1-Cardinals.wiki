@@ -1,6 +1,8 @@
 
 ## Histórico de Revisões
 
+## Histórico de Revisões
+
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
 20/03/2018 | 0.1.0 | Introdução | Lorrany Azevedo |
@@ -10,11 +12,26 @@
 20/03/2018 | 0.1.4 | Visão Geral | Lorrany Azevedo |
 20/03/2018 | 0.2.0 | Posicionamento | Mateus Augusto |
 20/03/2018 | 0.2.0 | Posicionamento | Mateus Augusto |
-20/03/2018 | 0.2.1 | Descrição dos Envolvidos | Mateus Augusto |
-21/03/2018 | 0.2.2 | Descrição dos Envolvidos | Mateus Augusto |
-21/03/2018 | 0.2.3 | Descrição dos Envolvidos | Mateus Augusto |
-22/03/2018 | 0.2.4 | Perspectiva do produto | Gustavo Duarte Moreira |
-22/03/2018 | 0.2.5 | Recursos do produto | Gustavo Duarte Moreira |
+20/03/2018 | 0.2.1 | Oportunidade de Negócio | Mateus Augusto |
+20/03/2018 | 0.2.2 | Descrição do problema | Mateus Augusto |
+21/03/2018 | 0.2.3 | Descrição da posição do produto | Mateus Augusto |
+21/03/2018 | 0.3.0 | Descrição dos Envolvidos | Mateus Augusto |
+21/03/2018 | 0.3.1 | Resumo das partes associadas | Mateus Augusto |
+21/03/2018 | 0.3.2 | Resumo dos usuários | Mateus Augusto |
+21/03/2018 | 0.3.3 | Ambiente de usuários | Mateus Augusto |
+22/03/2018 | 0.3.4 | Perfis das partes associadas | Mateus Augusto |
+23/03/2018 | 0.3.5 | Perfis dos usuários | Mateus Augusto |
+22/03/2018 | 0.3.6 | Necessidades principais dos usuários | Mateus Augusto |
+22/03/2018 | 0.3.7 | Alternativas e Concorrência | Mateus Augusto |
+22/03/2018 | 0.4.0 | Visão  Geral do produto | Gustavo Duarte Moreira |
+22/03/2018 | 0.4.1 | Perspectiva do produto | Gustavo Duarte Moreira |
+22/03/2018 | 0.5.0 | Recursos do produto | Gustavo Duarte Moreira |
+22/03/2018 | 0.7.0 | Outros requisitos do produto | Lorrany Azevedo |
+22/03/2018 | 0.7.1 | Requisitos de usuabilidade | Lorrany Azevedo |
+22/03/2018 | 0.7.2 | Requisitos do sistema | Lorrany Azevedo |
+22/03/2018 | 0.7.3 | Requisitos de desempenho | Lorrany Azevedo |
+22/03/2018 | 0.8.0 | Referências Bibliográficas | Lorrany Azevedo |
+
 
 ------------------------------------------------------------
 
@@ -131,15 +148,18 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 
 ## 3.3. Ambiente de usuário
 
-<p align="justify">O software poderá ser utilizado por meio de navegadores como:</p>
-* Google Chrome;
-* Mozilla Firefox;
+<p align="justify">O software poderá ser utilizado por meio de navegadores como:</p>  
+* Google Chrome;  
+* Mozilla Firefox;      
 
-## 3.4. Perfis das partes associadas
-### 3.4.1 Equipe de Desenvolvimento
+## 3.3.1 Perfis das partes associadas        
 
-----------|-------------
-----------|-------------     
+
+### 3.3.2 Equipe de Desenvolvimento      
+
+----------|-------------  
+----------|-------------           
+
 **Representantes** | [Lorrany Azevedo](https://github.com/lorryaze), [Gustavo Duarte](https://github.com/gustavoduartemoreira), [Mateus Augusto](https://github.com/Mateusas3s), [Matheus Gomes](https://github.com/matheusgomesf), [João Pedro](https://github.com/jpmartins201)
 **Descrição** | Desenvolvedores
 **Tipo** | Grupo de Estudadntes da Faculdade do Gama (FGA), matriculados na disciplina de Métodos de Desenvolvimento de Software
@@ -147,9 +167,9 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 **Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
 **Envolvimento** | Alto
 
-### 3.4.2 Equipe de Gestão de Projetos
+### 3.3.3 Equipe de Gestão de Projetos  
 ----------|-------------
-----------|-------------     
+----------|-------------       
 **Representantes** | [Amanda Bezerra](https://github.com/amandabezerra), [Lucas Costa](https://github.com/lucasca73), [Miguel Nery](https://github.com/MiguelNery), [Marlon Mendes](https://github.com/marlonbymendes), [Guilherme da Luz](https://github.com/daluzguilherme)
 **Descrição** | Gerentes de Projeto
 **Tipo** | Grupo de Estudadntes da Faculdade do Gama (FGA), matriculados na disciplina de ENgenharia de Produto de Software
@@ -157,7 +177,7 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 **Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
 **Envolvimento** | Alto
 
-### 3.4.3 Coaches
+### 3.3. Coaches
 ----------|-------------
 ----------|-------------     
 **Representantes** | [João Guilherme](#), [Sabryna](#)
