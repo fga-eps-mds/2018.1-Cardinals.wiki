@@ -9,14 +9,14 @@
 
 1. [Introdução](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o)       
   1.1 [Finalidade]()            
-  1.2 [Escopo]()
+  1.2 [Escopo]()   
   1.3 [Visão Geral]()
 
 2. [Representação da Arquitetura](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#2-representa%C3%A7%C3%A3o-da-arquitetura)
 
 3. [Metas e Restrições de Arquitetura](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)        
-  3.1 [Ambiente e Ferramentas de Desenvolvimento](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#31-ambiente-e-ferramentas-de-desenvolvimento)
-  3.2 [Segurança](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#32-seguran%C3%A7a)
+  3.1 [Ambiente e Ferramentas de Desenvolvimento](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#31-ambiente-e-ferramentas-de-desenvolvimento)   
+  3.2 [Segurança](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#32-seguran%C3%A7a)   
   3.3 [Integração de Software Pronto](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#33-integra%C3%A7%C3%A3o-de-software-pronto)
 
 4. [Visão Lógica](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#4-vis%C3%A3o-l%C3%B3gica)              
@@ -74,8 +74,6 @@ As ferramentas de desenvolvimento serão:</p>
 ## 3.2 Segurança
 <p align="justify"></p>
 
-+ 
-+ 
 
 ## 3.3 Integração de Software Pronto
 <p align="justify"> </p>
@@ -86,20 +84,20 @@ As ferramentas de desenvolvimento serão:</p>
 <p align="justify"> Design Responsivo é uma técnica de estruturação HTML e CSS, em que o site se adapta ao browser do usuário sem precisar definir diversas folhas de estilos para cada resolução.
 Na arquitetura MTV, os dados serão lidos, escritos e validados na camada Model. Tudo que diz respeito aos dados serão tratados aqui. Por exemplo a validação dos dados de login do usuário será feita na Model. A camada Template, é a camada responsável por “comunicar-se com o usuário”. É onde as funcionalidades são mostradas na tela, usualmente é feita em XML ou HTML. E o por fim, a View que é responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual template será mostrado ao usuário.</p>
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2018.1-Cardinals/imagens/django-mtv.jpeg" alt="Django framework">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2018.1-Cardinals/imagens/esquema-django.jpeg" alt="Django framework">
 <p>Figura 2 </p>
 <p>Fonte: https://pt.slideshare.net/AnushaChickermane/saasy-maps </p>
 
 
 
 ## 4.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-![diagrama de classes]()
+
 
 # 5. Visão de Processos
 <p align="justify"></p>
 
 # 6. Visão de Implantação
-<p align="justify"></p>
+<p align="justify">O software será implementado de forma que o mesmo possa ser utilizado simultaneamente, utilizando para isso o paralelismo (threads), em que a cada nova solicitação de conexão à base de dados, um novo processo (“processo filho”) é criado, fazendo com que o tempo de cpu do hardware sobre o qual roda o software seja compartilhado com todos os novos processos. Ao fim de cada processo “filho”, o mesmo é finalizado, devolvendo à cpu a porção de tempo (tempo de cpu) utilizada, que fica disponível para ser utilizado por um novo processo.</p>
 
 # 7. Visão da Implementação.         
 

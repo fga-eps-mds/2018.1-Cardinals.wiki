@@ -1,4 +1,3 @@
-# Documento de Visão
 
 ## Histórico de Revisões
 
