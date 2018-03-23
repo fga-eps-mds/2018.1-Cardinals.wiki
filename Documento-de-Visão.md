@@ -68,7 +68,7 @@
 
 ### 1.1. Objetivo
 
-O propósito deste documento é aprensetar a plataforma Falko e determinar suas ultilidades e funcionalidades, com isso serão relatadas de forma detalhada e objetiva, todas as inovações e vantagens oferecidas pela aplicação, através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimentoda plataforma para os usuários e investidores que irão utilizá-la.
+O propósito deste documento é aprensetar a plataforma Cardinals e determinar suas ultilidades e funcionalidades, com isso serão relatadas de forma detalhada e objetiva, todas as inovações e vantagens oferecidas pela aplicação, através de tópicos que irão relatar a descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto, entre outros. Tudo isso será feito de forma à facilitar o entendimentoda plataforma para os usuários e investidores que irão utilizá-la.
 
 ### 1.2. Escopo
 
