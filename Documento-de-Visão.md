@@ -241,3 +241,5 @@ Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear s
 
 
 # 8. Referências Bibliográficas
+
++ FUNPAR.UFPR.com. Artefato: Documento de Visão. Disponível em: http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision_sp.htm. Acesso em 22 de Março de 2018.
