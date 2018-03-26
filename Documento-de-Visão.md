@@ -31,7 +31,7 @@
 22/03/2018 | 0.7.2 | Requisitos do sistema | Lorrany Azevedo |
 22/03/2018 | 0.7.3 | Requisitos de desempenho | Lorrany Azevedo |
 22/03/2018 | 0.8.0 | Referências Bibliográficas | Lorrany Azevedo |
-
+23/03/2018 | 0.9.0 | Restrições | Matheus Gomes |
 
 ------------------------------------------------------------
 
