@@ -18,8 +18,6 @@
 
 3. [Metas e Restrições de Arquitetura](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#3-metas-e-restri%C3%A7%C3%B5es-da-arquitetura)        
   3.1 [Ambiente e Ferramentas de Desenvolvimento](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#31-ambiente-e-ferramentas-de-desenvolvimento)   
-  3.2 [Segurança](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#32-seguran%C3%A7a)   
-  3.3 [Integração de Software Pronto](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#33-integra%C3%A7%C3%A3o-de-software-pronto)
 
 4. [Visão Lógica](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#4-vis%C3%A3o-l%C3%B3gica)              
   4.1 [Visão Geral](https://github.com/fga-gpp-mds/2018.1-Cardinals/wiki/Documento-de-Arquitetura#41-vis%C3%A3o-geral)                 
@@ -72,14 +70,6 @@ As ferramentas de desenvolvimento serão:</p>
 
 + Linguagem Python em sua última versão oficial 3.6.2;
 + Framework Django em sua última versão oficial 1.11.4.
-
-## 3.2 Segurança
-<p align="justify"></p>
-
-
-## 3.3 Integração de Software Pronto
-<p align="justify"> </p>
-<p align="justify"></p>
 
 # 4. Visão Lógica
 ## 4.1 Visão Geral
