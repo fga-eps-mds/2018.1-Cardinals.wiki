@@ -152,14 +152,13 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 * Google Chrome;  
 * Mozilla Firefox;      
 
-## 3.3.1 Perfis das partes associadas        
+## 3.4. Perfis das partes associadas        
 
 
-### 3.3.2 Equipe de Desenvolvimento      
+### 3.4.1 Equipe de Desenvolvimento      
 
 ----------|-------------  
 ----------|-------------           
-
 **Representantes** | [Lorrany Azevedo](https://github.com/lorryaze), [Gustavo Duarte](https://github.com/gustavoduartemoreira), [Mateus Augusto](https://github.com/Mateusas3s), [Matheus Gomes](https://github.com/matheusgomesf), [João Pedro](https://github.com/jpmartins201)
 **Descrição** | Desenvolvedores
 **Tipo** | Grupo de Estudadntes da Faculdade do Gama (FGA), matriculados na disciplina de Métodos de Desenvolvimento de Software
@@ -167,7 +166,7 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 **Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
 **Envolvimento** | Alto
 
-### 3.3.3 Equipe de Gestão de Projetos  
+### 3.4.2 Equipe de Gestão de Projetos  
 ----------|-------------
 ----------|-------------       
 **Representantes** | [Amanda Bezerra](https://github.com/amandabezerra), [Lucas Costa](https://github.com/lucasca73), [Miguel Nery](https://github.com/MiguelNery), [Marlon Mendes](https://github.com/marlonbymendes), [Guilherme da Luz](https://github.com/daluzguilherme)
@@ -177,7 +176,7 @@ Equipe de desenvolvimento| Pessoal que deseja um ambiente para organizar e gerir
 **Critérios de Sucesso** | Aplicar metodologias ágeis ao longo do processo e obter um produto que satisfaça a necessidade do cliente.
 **Envolvimento** | Alto
 
-### 3.3. Coaches
+### 3.4.3 Coaches
 ----------|-------------
 ----------|-------------     
 **Representantes** | [João Guilherme](#), [Sabryna](#)
