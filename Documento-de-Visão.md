@@ -32,6 +32,7 @@
 22/03/2018 | 0.7.3 | Requisitos de desempenho | Lorrany Azevedo |
 22/03/2018 | 0.8.0 | Referências Bibliográficas | Lorrany Azevedo |
 23/03/2018 | 0.9.0 | Restrições | Matheus Gomes |
+25/06/2018 | 0.9.1 | Descrição dos Envolvidos | João Pedro |
 
 ------------------------------------------------------------
 
@@ -223,6 +224,9 @@ Mapear se exixtem ferramentas de automatização no projeto  |  Alta  | Mapear s
 
 ### 3.7.3 ZenHub
 <p align="justify">É uma ferramenta que visa melhorar o planejamento e desempenho de equipes que utilizam metodologias ágeis. Uma de suas vantagens é que é um software gratuito e se integra diretamente ao GitHub, de maneira simples. Entretanto, o software não possui uma disposição limpa de resultados para que o gerente do projeto possa avaliar o andamento.</p>
+
+### 3.7.4 Gitana
+<p align="justify">Software baseado em SQL para inspecionar atividades de projeto, utiliza dados dos repositórios Git, rastreadores de problemas, sites de perguntas e respostas e serviços de mensagens instantâneas para um banco de dados relacional, a fim de facilitar as atividades de navegação e consulta com sintaxe e ferramentas SQL padrão. Para garantir a eficiência, um mecanismo de propagação incremental atualiza o conteúdo do banco de dados com as atividades de projeto mais recentes. Também fornece suporte para gerar relatórios de atividades do projeto e realizar análises de redes complexas.</p>
 
 # 4. Visão geral do produto
 ## 4.1. Perspectiva do produto
